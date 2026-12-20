@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Large raw omics / local archives (never commit)
+*.h5
+*.h5ad
+*.tar
+*.tar.gz
+*.mtx.gz
+*.parquet
+*.gct
+*.npy
+*.docx
+*.pdf
+raw_data/
+outputs_tmp/

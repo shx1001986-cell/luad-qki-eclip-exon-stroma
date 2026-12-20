@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+type: software
+title: QKI eCLIP-proximal exon usage tracks PDGFRB-associated stromal expression in primary lung adenocarcinoma
+message: If you use this code or derived verification tables, please cite this software release.
+version: 1.0.0
+date-released: '2026-12-20'
+license: MIT
+repository-code: https://github.com/SHX1001986-cell/luad-qki-eclip-exon-stroma
+keywords:
+- lung adenocarcinoma
+- alternative splicing
+- QKI
+- RBM47
+- eCLIP
+- PDGFRB
+- perivascular stroma
+- spatial transcriptomics
+- reproducibility
+authors:
+- family-names: Su
+  given-names: Hongxin
+  email: suhx2024@lzu.edu.cn
+  orcid: https://orcid.org/0000-0002-2739-2521
+  affiliation: Department of Radiation Oncology, The First Hospital of Lanzhou University; The First Clinical Medical College of Lanzhou University
+- family-names: Su
+  given-names: Fei
+  email: sufei19881216@163.com
+  orcid: https://orcid.org/0000-0002-5498-6130
+  affiliation: Department of Oncology, The First Hospital of Lanzhou University
+- family-names: Dai
+  given-names: Ziying
+  email: daizy16@lzu.edu.cn
+  affiliation: Department of Radiation Oncology, The First Hospital of Lanzhou University; The First Clinical Medical College of Lanzhou University
+- family-names: Guan
+  given-names: Quanlin
+  email: guanql@lzu.edu.cn
+  orcid: https://orcid.org/0000-0003-0409-6823
+  affiliation: Department of Surgical Oncology, The First Hospital of Lanzhou University; The First Clinical Medical College of Lanzhou University

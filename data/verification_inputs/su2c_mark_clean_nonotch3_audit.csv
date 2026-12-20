@@ -1,0 +1,200 @@
+Table_Source,Scheme,Endpoint_Scope,Threshold,Row_Type,Contrast_or_Group,n,Events,At_Risk_at_tau,Est,CI_lo,CI_hi,P_value,Delta_AUC_vs_CD8,Detail,Subset,Comparison,Legacy_State,Clean_State,Count,Overall_Agreement_Pct
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_All_NSCLC_n137,,BOR_AUC,M1_CD8_Only,137.0,53.0,,0.5858,0.4836,0.6907,1.0,0.0,"Delta_CI95=[+0.0000,+0.0000]; CD8_AUC=0.5858",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_All_NSCLC_n137,,BOR_AUC,M3_CleanNoNOTCH3,137.0,53.0,,0.5777,0.4775,0.6813,0.27618729374784623,-0.0081,"Delta_CI95=[-0.0226,+0.0065]; CD8_AUC=0.5858",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_All_NSCLC_n137,,BOR_AUC,M3_Legacy,137.0,53.0,,0.5784,0.4784,0.6824,0.29417411002624894,-0.0074,"Delta_CI95=[-0.0213,+0.0064]; CD8_AUC=0.5858",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_All_NSCLC_n137,,BOR_AUC,HotIndex_CleanNoNOTCH3,137.0,53.0,,0.5925,0.4924,0.6907,0.8396805304549001,0.0067,"Delta_CI95=[-0.0585,+0.0720]; CD8_AUC=0.5858",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_All_NSCLC_n137,,BOR_AUC,HotIndex_Legacy,137.0,53.0,,0.6027,0.5013,0.6992,0.6238626599020669,0.0168,"Delta_CI95=[-0.0505,+0.0842]; CD8_AUC=0.5858",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_All_NSCLC_n137,,BOR_AUC_Diff,M3_Clean_minus_M3_Legacy,137.0,53.0,,-0.0007,-0.0028,0.0015,0.5411415169667662,,Clean=0.5777 vs Legacy=0.5784,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_All_NSCLC_n137,0.4176,BOR_Rate_Wilson95,Inflamed_Hot,39.0,18.0,,46.15,31.57,61.43,,,18/39 (46.2%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_All_NSCLC_n137,0.4176,BOR_Rate_Wilson95,Cold_A_Desert,51.0,22.0,,43.14,30.5,56.73,,,22/51 (43.1%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_All_NSCLC_n137,0.4176,BOR_Rate_Wilson95,Cold_B_Excluded,47.0,13.0,,27.66,16.94,41.76,,,13/47 (27.7%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_All_NSCLC_n137,0.4176,BOR_Fisher_OR,Hot_vs_PooledCold,137.0,53.0,,1.5429,0.7266,3.2762,0.3312367275448522,,18/39 vs 35/98,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_All_NSCLC_n137,0.4176,BOR_Fisher_OR,Hot_vs_ColdB,137.0,53.0,,2.2418,0.914,5.4981,0.11376427011518275,,18/39 vs 13/47,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_All_NSCLC_n137,0.4176,BOR_Fisher_OR,Hot_vs_ColdA,137.0,53.0,,1.1299,0.4884,2.6138,0.8322958083369503,,18/39 vs 22/51,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_All_NSCLC_n137,0.4176,BOR_Fisher_OR,ColdB_vs_ColdA,137.0,53.0,,0.504,0.2163,1.1744,0.14082223114620418,,13/47 vs 22/51,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_All_NSCLC_n137,0.2546,BOR_Rate_Wilson95,Inflamed_Hot,46.0,23.0,,50.0,36.12,63.88,,,23/46 (50.0%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_All_NSCLC_n137,0.2546,BOR_Rate_Wilson95,Cold_A_Desert,47.0,19.0,,40.43,27.64,54.66,,,19/47 (40.4%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_All_NSCLC_n137,0.2546,BOR_Rate_Wilson95,Cold_B_Excluded,44.0,11.0,,25.0,14.57,39.44,,,11/44 (25.0%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_All_NSCLC_n137,0.2546,BOR_Fisher_OR,Hot_vs_PooledCold,137.0,53.0,,2.0333,0.9852,4.1967,0.06424149605386564,,23/46 vs 30/91,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_All_NSCLC_n137,0.2546,BOR_Fisher_OR,Hot_vs_ColdB,137.0,53.0,,3.0,1.2267,7.3366,0.01761982910345066,,23/46 vs 11/44,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_All_NSCLC_n137,0.2546,BOR_Fisher_OR,Hot_vs_ColdA,137.0,53.0,,1.4737,0.6486,3.3481,0.4077585325198255,,23/46 vs 19/47,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_All_NSCLC_n137,0.2546,BOR_Fisher_OR,ColdB_vs_ColdA,137.0,53.0,,0.4912,0.2003,1.2049,0.12665895262947433,,11/44 vs 19/47,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_All_NSCLC_n137,0.245,BOR_Rate_Wilson95,Inflamed_Hot,45.0,22.0,,48.89,34.96,63.0,,,22/45 (48.9%),,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_All_NSCLC_n137,0.245,BOR_Rate_Wilson95,Cold_A_Desert,48.0,20.0,,41.67,28.85,55.72,,,20/48 (41.7%),,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_All_NSCLC_n137,0.245,BOR_Rate_Wilson95,Cold_B_Excluded,44.0,11.0,,25.0,14.57,39.44,,,11/44 (25.0%),,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_All_NSCLC_n137,0.245,BOR_Fisher_OR,Hot_vs_PooledCold,137.0,53.0,,1.8822,0.9098,3.894,0.09591569578914816,,22/45 vs 31/92,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_All_NSCLC_n137,0.245,BOR_Fisher_OR,Hot_vs_ColdB,137.0,53.0,,2.8696,1.1684,7.0474,0.027984475948269107,,22/45 vs 11/44,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_All_NSCLC_n137,0.245,BOR_Fisher_OR,Hot_vs_ColdA,137.0,53.0,,1.3391,0.5903,3.0378,0.5355974614527692,,22/45 vs 20/48,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_All_NSCLC_n137,0.245,BOR_Fisher_OR,ColdB_vs_ColdA,137.0,53.0,,0.4667,0.1913,1.1382,0.12269531577270876,,11/44 vs 20/48,,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_LUAD_n103,,BOR_AUC,M1_CD8_Only,103.0,39.0,,0.6226,0.4996,0.7372,1.0,0.0,"Delta_CI95=[+0.0000,+0.0000]; CD8_AUC=0.6226",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_LUAD_n103,,BOR_AUC,M3_CleanNoNOTCH3,103.0,39.0,,0.6146,0.4904,0.7272,0.37962852952036397,-0.008,"Delta_CI95=[-0.0259,+0.0099]; CD8_AUC=0.6226",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_LUAD_n103,,BOR_AUC,M3_Legacy,103.0,39.0,,0.6162,0.4928,0.7292,0.4667772818151352,-0.0064,"Delta_CI95=[-0.0237,+0.0109]; CD8_AUC=0.6226",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_LUAD_n103,,BOR_AUC,HotIndex_CleanNoNOTCH3,103.0,39.0,,0.6506,0.5369,0.7508,0.3832819511290272,0.028,"Delta_CI95=[-0.0350,+0.0911]; CD8_AUC=0.6226",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_LUAD_n103,,BOR_AUC,HotIndex_Legacy,103.0,39.0,,0.6619,0.5449,0.7645,0.24103170370488758,0.0393,"Delta_CI95=[-0.0264,+0.1049]; CD8_AUC=0.6226",,,,,,
+JointPH_and_UnifiedClean,Unified_Score_AUC,BOR_LUAD_n103,,BOR_AUC_Diff,M3_Clean_minus_M3_Legacy,103.0,39.0,,-0.0016,-0.0045,0.0013,0.27861831269280846,,Clean=0.6146 vs Legacy=0.6162,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_LUAD_n103,0.4176,BOR_Rate_Wilson95,Inflamed_Hot,27.0,14.0,,51.85,33.99,69.26,,,14/27 (51.9%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_LUAD_n103,0.4176,BOR_Rate_Wilson95,Cold_A_Desert,37.0,15.0,,40.54,26.35,56.51,,,15/37 (40.5%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_LUAD_n103,0.4176,BOR_Rate_Wilson95,Cold_B_Excluded,39.0,10.0,,25.64,14.57,41.08,,,10/39 (25.6%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_LUAD_n103,0.4176,BOR_Fisher_OR,Hot_vs_PooledCold,103.0,39.0,,2.1969,0.8987,5.3702,0.10648732968175584,,14/27 vs 25/76,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_LUAD_n103,0.4176,BOR_Fisher_OR,Hot_vs_ColdB,103.0,39.0,,3.1231,1.1013,8.8568,0.03901026856457232,,14/27 vs 10/39,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_LUAD_n103,0.4176,BOR_Fisher_OR,Hot_vs_ColdA,103.0,39.0,,1.5795,0.5809,4.2948,0.4490447195648324,,14/27 vs 15/37,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,BOR_LUAD_n103,0.4176,BOR_Fisher_OR,ColdB_vs_ColdA,103.0,39.0,,0.5057,0.1911,1.3386,0.22328510167845253,,10/39 vs 15/37,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_LUAD_n103,0.2546,BOR_Rate_Wilson95,Inflamed_Hot,33.0,18.0,,54.55,37.99,70.16,,,18/33 (54.5%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_LUAD_n103,0.2546,BOR_Rate_Wilson95,Cold_A_Desert,33.0,12.0,,36.36,22.19,53.38,,,12/33 (36.4%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_LUAD_n103,0.2546,BOR_Rate_Wilson95,Cold_B_Excluded,37.0,9.0,,24.32,13.36,40.12,,,9/37 (24.3%),,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_LUAD_n103,0.2546,BOR_Fisher_OR,Hot_vs_PooledCold,103.0,39.0,,2.8,1.1909,6.5832,0.02855847224358819,,18/33 vs 21/70,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_LUAD_n103,0.2546,BOR_Fisher_OR,Hot_vs_ColdB,103.0,39.0,,3.7333,1.3507,10.3186,0.013848302466387404,,18/33 vs 9/37,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_LUAD_n103,0.2546,BOR_Fisher_OR,Hot_vs_ColdA,103.0,39.0,,2.1,0.7833,5.6302,0.21619366736642628,,18/33 vs 12/33,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,BOR_LUAD_n103,0.2546,BOR_Fisher_OR,ColdB_vs_ColdA,103.0,39.0,,0.5625,0.2002,1.5804,0.30608990282601717,,9/37 vs 12/33,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_LUAD_n103,0.245,BOR_Rate_Wilson95,Inflamed_Hot,31.0,16.0,,51.61,34.84,68.03,,,16/31 (51.6%),,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_LUAD_n103,0.245,BOR_Rate_Wilson95,Cold_A_Desert,34.0,13.0,,38.24,23.9,54.96,,,13/34 (38.2%),,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_LUAD_n103,0.245,BOR_Rate_Wilson95,Cold_B_Excluded,38.0,10.0,,26.32,14.97,42.01,,,10/38 (26.3%),,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_LUAD_n103,0.245,BOR_Fisher_OR,Hot_vs_PooledCold,103.0,39.0,,2.2725,0.9605,5.3765,0.07706254898992093,,16/31 vs 23/72,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_LUAD_n103,0.245,BOR_Fisher_OR,Hot_vs_ColdB,103.0,39.0,,2.9867,1.0892,8.1899,0.04567061215481427,,16/31 vs 10/38,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_LUAD_n103,0.245,BOR_Fisher_OR,Hot_vs_ColdA,103.0,39.0,,1.7231,0.642,4.6244,0.32428774445895747,,16/31 vs 13/34,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,BOR_LUAD_n103,0.245,BOR_Fisher_OR,ColdB_vs_ColdA,103.0,39.0,,0.5769,0.2123,1.5681,0.3190349405610997,,10/38 vs 13/34,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_Global_LogRank,3State_Global,143.0,70.0,,4.0274,,,0.13349151907279294,,chi2=4.0274,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_Pairwise_LogRank,ColdB_vs_ColdA,101.0,56.0,,0.8739,,,0.34987579431643034,,,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_Cox_HR_Univ,ColdB_vs_Hot,143.0,70.0,,1.9275,1.0057,3.6941,0.04802466841597356,,PH_P=0.4486,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_Cox_HR_Univ,ColdA_vs_Hot,143.0,70.0,,1.4878,0.7872,2.8117,0.2212395258094569,,PH_P=0.8151,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_Cox_HR_Univ,ColdB_vs_ColdA,101.0,56.0,,1.2866,0.7585,2.1824,0.3499290453800563,,,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_MV_n142,0.4176,OS_Cox_HR_Multivar,ColdB_vs_Hot_Adj_AgeSexHistLine,142.0,69.0,,1.9555,0.9695,3.9447,0.06102429809208103,,Adj: Age_z + Sex_Male + Is_LUAD + Line_of_Therapy,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_MV_n142,0.4176,OS_Cox_HR_Multivar,ColdA_vs_Hot_Adj_AgeSexHistLine,142.0,69.0,,1.5501,0.8006,3.0012,0.1934932870997743,,Adj: Age_z + Sex_Male + Is_LUAD + Line_of_Therapy,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_KM_Median,Inflamed_Hot,42.0,14.0,7.0,30.78,13.27,,,,"t0=42, t12=19, t24=7, t30=3, t36=0",,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_KM_Median,Cold_A_Desert,53.0,30.0,12.0,18.4,11.93,24.34,,,"t0=53, t12=29, t24=12, t30=10, t36=3",,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_KM_Median,Cold_B_Excluded,48.0,26.0,8.0,13.01,7.72,29.93,,,"t0=48, t12=21, t24=8, t30=5, t36=0",,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_24mo,Inflamed_Hot,42.0,14.0,7.0,18.267,15.542,20.791,,,tau=24mo; n_risk=7,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_24mo,Cold_A_Desert,53.0,30.0,12.0,16.01,13.648,18.187,,,tau=24mo; n_risk=12,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_24mo,Cold_B_Excluded,48.0,26.0,8.0,13.896,11.176,16.644,,,tau=24mo; n_risk=8,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_24mo_Diff,Cold_B_Excluded_minus_Inflamed_Hot,143.0,70.0,27.0,-4.371,-8.158,-0.623,0.02250366017695159,,boot_se=1.916,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_24mo_Diff,Cold_A_Desert_minus_Inflamed_Hot,143.0,70.0,27.0,-2.257,-5.636,1.27,0.20253111973422566,,boot_se=1.771,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_24mo_Diff,Cold_B_Excluded_minus_Cold_A_Desert,143.0,70.0,27.0,-2.114,-5.805,1.524,0.24685043088752845,,boot_se=1.826,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_30mo,Inflamed_Hot,42.0,14.0,3.0,21.698,18.161,25.14,,,tau=30mo; n_risk=3,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_30mo,Cold_A_Desert,53.0,30.0,10.0,18.131,15.1,20.875,,,tau=30mo; n_risk=10,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_30mo,Cold_B_Excluded,48.0,26.0,5.0,16.075,12.532,19.638,,,tau=30mo; n_risk=5,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_30mo_Diff,Cold_B_Excluded_minus_Inflamed_Hot,143.0,70.0,18.0,-5.623,-10.616,-0.252,0.02946943486882752,,boot_se=2.583,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_30mo_Diff,Cold_A_Desert_minus_Inflamed_Hot,143.0,70.0,18.0,-3.567,-8.08,1.059,0.12782398443525766,,boot_se=2.342,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_30mo_Diff,Cold_B_Excluded_minus_Cold_A_Desert,143.0,70.0,18.0,-2.056,-6.768,2.639,0.383027950837616,,boot_se=2.357,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_36mo,Inflamed_Hot,42.0,14.0,0.0,23.637,19.204,28.835,,,tau=36mo; n_risk=0,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_36mo,Cold_A_Desert,53.0,30.0,3.0,20.193,16.467,23.877,,,tau=36mo; n_risk=3,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_36mo,Cold_B_Excluded,48.0,26.0,0.0,17.894,13.504,22.364,,,tau=36mo; n_risk=0,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_36mo_Diff,Cold_B_Excluded_minus_Inflamed_Hot,143.0,70.0,3.0,-5.742,-12.684,0.39,0.08697756322604895,,boot_se=3.355,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_36mo_Diff,Cold_A_Desert_minus_Inflamed_Hot,143.0,70.0,3.0,-3.444,-9.876,2.325,0.27171629120367335,,boot_se=3.133,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_RMST_36mo_Diff,Cold_B_Excluded_minus_Cold_A_Desert,143.0,70.0,3.0,-2.298,-8.15,3.286,0.4336451331403789,,boot_se=2.935,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_Global_LogRank,3State_Global,143.0,70.0,,7.2145,,,0.027126322870648208,,chi2=7.2145,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_Pairwise_LogRank,ColdB_vs_ColdA,94.0,54.0,,1.5612,,,0.2114873594024808,,,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_Cox_HR_Univ,ColdB_vs_Hot,143.0,70.0,,2.3083,1.2368,4.308,0.008601359776771228,,PH_P=0.4924,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_Cox_HR_Univ,ColdA_vs_Hot,143.0,70.0,,1.6215,0.8765,3.0,0.12359471628318787,,PH_P=0.7995,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_Cox_HR_Univ,ColdB_vs_ColdA,94.0,54.0,,1.4075,0.8222,2.4095,0.21269264411846664,,,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_MV_n142,0.2546,OS_Cox_HR_Multivar,ColdB_vs_Hot_Adj_AgeSexHistLine,142.0,69.0,,2.4062,1.2199,4.7459,0.011290793035813675,,Adj: Age_z + Sex_Male + Is_LUAD + Line_of_Therapy,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_MV_n142,0.2546,OS_Cox_HR_Multivar,ColdA_vs_Hot_Adj_AgeSexHistLine,142.0,69.0,,1.6897,0.8954,3.1886,0.10546873235080832,,Adj: Age_z + Sex_Male + Is_LUAD + Line_of_Therapy,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_KM_Median,Inflamed_Hot,49.0,16.0,9.0,30.78,17.97,,,,"t0=49, t12=24, t24=9, t30=5, t36=1",,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_KM_Median,Cold_A_Desert,49.0,28.0,11.0,18.4,10.74,24.34,,,"t0=49, t12=26, t24=11, t30=9, t36=2",,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_KM_Median,Cold_B_Excluded,45.0,26.0,7.0,12.88,7.62,16.23,,,"t0=45, t12=19, t24=7, t30=4, t36=0",,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_24mo,Inflamed_Hot,49.0,16.0,9.0,18.497,15.995,20.771,,,tau=24mo; n_risk=9,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_24mo,Cold_A_Desert,49.0,28.0,11.0,15.906,13.623,18.317,,,tau=24mo; n_risk=11,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_24mo,Cold_B_Excluded,45.0,26.0,7.0,13.169,10.427,15.927,,,tau=24mo; n_risk=7,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_24mo_Diff,Cold_B_Excluded_minus_Inflamed_Hot,143.0,70.0,27.0,-5.328,-8.962,-1.642,0.004283931460418231,,boot_se=1.865,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_24mo_Diff,Cold_A_Desert_minus_Inflamed_Hot,143.0,70.0,27.0,-2.591,-5.955,0.954,0.1443872890270874,,boot_se=1.775,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_24mo_Diff,Cold_B_Excluded_minus_Cold_A_Desert,143.0,70.0,27.0,-2.737,-6.506,0.72,0.13783611825890119,,boot_se=1.844,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_30mo,Inflamed_Hot,49.0,16.0,5.0,21.979,18.747,25.08,,,tau=30mo; n_risk=5,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_30mo,Cold_A_Desert,49.0,28.0,9.0,18.002,15.029,21.111,,,tau=30mo; n_risk=9,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_30mo,Cold_B_Excluded,45.0,26.0,4.0,15.076,11.698,18.865,,,tau=30mo; n_risk=4,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_30mo_Diff,Cold_B_Excluded_minus_Inflamed_Hot,143.0,70.0,18.0,-6.903,-11.532,-1.71,0.00580227348774069,,boot_se=2.502,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_30mo_Diff,Cold_A_Desert_minus_Inflamed_Hot,143.0,70.0,18.0,-3.977,-8.176,0.716,0.08630408281872026,,boot_se=2.318,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_30mo_Diff,Cold_B_Excluded_minus_Cold_A_Desert,143.0,70.0,18.0,-2.926,-7.529,1.762,0.22215039870419495,,boot_se=2.397,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_36mo,Inflamed_Hot,49.0,16.0,1.0,24.703,20.34,28.802,,,tau=36mo; n_risk=1,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_36mo,Cold_A_Desert,49.0,28.0,2.0,20.021,16.107,23.952,,,tau=36mo; n_risk=2,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_36mo,Cold_B_Excluded,45.0,26.0,0.0,16.605,12.375,21.124,,,tau=36mo; n_risk=0,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_36mo_Diff,Cold_B_Excluded_minus_Inflamed_Hot,143.0,70.0,3.0,-8.098,-14.174,-1.697,0.011060748384704834,,boot_se=3.187,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_36mo_Diff,Cold_A_Desert_minus_Inflamed_Hot,143.0,70.0,3.0,-4.681,-10.601,1.489,0.12492080683597412,,boot_se=3.051,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_RMST_36mo_Diff,Cold_B_Excluded_minus_Cold_A_Desert,143.0,70.0,3.0,-3.417,-9.44,2.66,0.26312009516897106,,boot_se=3.053,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_Global_LogRank,3State_Global,143.0,70.0,,5.839,,,0.05396072892398884,,chi2=5.8390,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_Pairwise_LogRank,ColdB_vs_ColdA,95.0,54.0,,1.7213,,,0.18953149937274114,,,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_Cox_HR_Univ,ColdB_vs_Hot,143.0,70.0,,2.1118,1.132,3.9398,0.018792771415934946,,PH_P=0.3613,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_Cox_HR_Univ,ColdA_vs_Hot,143.0,70.0,,1.453,0.7841,2.6926,0.23519994140334047,,PH_P=0.9732,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_Cox_HR_Univ,ColdB_vs_ColdA,95.0,54.0,,1.4314,0.8362,2.4502,0.19096249263628845,,,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_MV_n142,0.245,OS_Cox_HR_Multivar,ColdB_vs_Hot_Adj_AgeSexHistLine,142.0,69.0,,2.2374,1.122,4.4616,0.022208856794102803,,Adj: Age_z + Sex_Male + Is_LUAD + Line_of_Therapy,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_MV_n142,0.245,OS_Cox_HR_Multivar,ColdA_vs_Hot_Adj_AgeSexHistLine,142.0,69.0,,1.5205,0.8055,2.8699,0.1960858421628799,,Adj: Age_z + Sex_Male + Is_LUAD + Line_of_Therapy,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_KM_Median,Inflamed_Hot,48.0,16.0,8.0,30.78,13.27,,,,"t0=48, t12=22, t24=8, t30=4, t36=0",,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_KM_Median,Cold_A_Desert,51.0,28.0,12.0,18.89,11.93,35.45,,,"t0=51, t12=27, t24=12, t30=10, t36=3",,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_KM_Median,Cold_B_Excluded,44.0,26.0,7.0,12.88,7.62,16.23,,,"t0=44, t12=20, t24=7, t30=4, t36=0",,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_24mo,Inflamed_Hot,48.0,16.0,8.0,18.268,15.769,20.582,,,tau=24mo; n_risk=8,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_24mo,Cold_A_Desert,51.0,28.0,12.0,16.11,13.741,18.517,,,tau=24mo; n_risk=12,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_24mo,Cold_B_Excluded,44.0,26.0,7.0,13.288,10.615,16.086,,,tau=24mo; n_risk=7,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_24mo_Diff,Cold_B_Excluded_minus_Inflamed_Hot,143.0,70.0,27.0,-4.981,-8.588,-1.314,0.007936499058265854,,boot_se=1.876,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_24mo_Diff,Cold_A_Desert_minus_Inflamed_Hot,143.0,70.0,27.0,-2.158,-5.58,1.424,0.20969905260851773,,boot_se=1.720,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_24mo_Diff,Cold_B_Excluded_minus_Cold_A_Desert,143.0,70.0,27.0,-2.823,-6.362,0.902,0.12154948425049475,,boot_se=1.823,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_30mo,Inflamed_Hot,48.0,16.0,4.0,21.612,18.188,24.941,,,tau=30mo; n_risk=4,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_30mo,Cold_A_Desert,51.0,28.0,10.0,18.312,15.321,21.422,,,tau=30mo; n_risk=10,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_30mo,Cold_B_Excluded,44.0,26.0,4.0,15.277,11.745,18.938,,,tau=30mo; n_risk=4,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_30mo_Diff,Cold_B_Excluded_minus_Inflamed_Hot,143.0,70.0,18.0,-6.335,-11.007,-1.253,0.012913792361181859,,boot_se=2.548,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_30mo_Diff,Cold_A_Desert_minus_Inflamed_Hot,143.0,70.0,18.0,-3.301,-7.559,1.348,0.15633855037727276,,boot_se=2.328,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_30mo_Diff,Cold_B_Excluded_minus_Cold_A_Desert,143.0,70.0,18.0,-3.035,-7.688,1.829,0.21493755765028866,,boot_se=2.447,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_36mo,Inflamed_Hot,48.0,16.0,0.0,23.987,19.508,28.456,,,tau=36mo; n_risk=0,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_36mo,Cold_A_Desert,51.0,28.0,3.0,20.451,16.712,24.286,,,tau=36mo; n_risk=3,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_36mo,Cold_B_Excluded,44.0,26.0,0.0,16.872,12.566,21.488,,,tau=36mo; n_risk=0,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_36mo_Diff,Cold_B_Excluded_minus_Inflamed_Hot,143.0,70.0,3.0,-7.115,-13.384,-0.512,0.0282801564379683,,boot_se=3.244,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_36mo_Diff,Cold_A_Desert_minus_Inflamed_Hot,143.0,70.0,3.0,-3.535,-9.105,2.305,0.23475578773595784,,boot_se=2.975,,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_RMST_36mo_Diff,Cold_B_Excluded_minus_Cold_A_Desert,143.0,70.0,3.0,-3.579,-9.354,2.044,0.2208706747013791,,boot_se=2.924,,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_n143,0.2546,OS_Schoenfeld_PH_Joint_Global,Global_Joint_df2,143.0,70.0,,1.2242,,,0.5422150418698627,,"GT_joint_rank_chi2=1.2242 (P=0.5422); GT_joint_km_P=0.5385; old_marginal_sum_chi2=0.5359 (DEPRECATED); lifelines_marg_P={'Is_ColdA': 0.7995, 'Is_ColdB': 0.4924}",,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Int153_Cut,OS_MV_n142,0.2546,OS_Schoenfeld_PH_Joint_Global,MV_Global_Joint_df6,142.0,69.0,,8.0971,,,0.23107895324934977,,"Adj Age+Sex+LUAD+Line (no PD-L1/TMB); GT_joint_rank_P=0.2311; marg_P={'Age_z': 0.0332, 'Is_ColdA': 0.6607, 'Is_ColdB': 0.7488, 'Is_LUAD': 0.6884, 'Line_of_Therapy': 0.3907, 'Sex_Male': 0.7606}",,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_n143,0.4176,OS_Schoenfeld_PH_Joint_Global,Global_Joint_df2,143.0,70.0,,1.5319,,,0.4648930483650606,,"GT_joint_rank_chi2=1.5319 (P=0.4649); GT_joint_km_P=0.4685; old_marginal_sum_chi2=0.6290 (DEPRECATED); lifelines_marg_P={'Is_ColdA': 0.8151, 'Is_ColdB': 0.4486}",,,,,,
+JointPH_and_UnifiedClean,CleanNoNOTCH3_Ext4GEO_Cut,OS_MV_n142,0.4176,OS_Schoenfeld_PH_Joint_Global,MV_Global_Joint_df6,142.0,69.0,,8.7341,,,0.1890936105960379,,"Adj Age+Sex+LUAD+Line (no PD-L1/TMB); GT_joint_rank_P=0.1891; marg_P={'Age_z': 0.0347, 'Is_ColdA': 0.6544, 'Is_ColdB': 0.6524, 'Is_LUAD': 0.5491, 'Line_of_Therapy': 0.376, 'Sex_Male': 0.7246}",,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_n143,0.245,OS_Schoenfeld_PH_Joint_Global,Global_Joint_df2,143.0,70.0,,1.4169,,,0.4924020303506407,,"GT_joint_rank_chi2=1.4169 (P=0.4924); GT_joint_km_P=0.5006; old_marginal_sum_chi2=0.8345 (DEPRECATED); lifelines_marg_P={'Is_ColdA': 0.9732, 'Is_ColdB': 0.3613}",,,,,,
+JointPH_and_UnifiedClean,Legacy_Int153_Ref,OS_MV_n142,0.245,OS_Schoenfeld_PH_Joint_Global,MV_Global_Joint_df6,142.0,69.0,,8.9407,,,0.17694315730685867,,"Adj Age+Sex+LUAD+Line (no PD-L1/TMB); GT_joint_rank_P=0.1769; marg_P={'Age_z': 0.0225, 'Is_ColdA': 0.7575, 'Is_ColdB': 0.5983, 'Is_LUAD': 0.5804, 'Line_of_Therapy': 0.3927, 'Sex_Male': 0.8422}",,,,,,
+JointPH_and_UnifiedClean,Denominator_Audit,SU2C_Matched_n153,,Exact_Overlap_Audit,BOR_OS_PDL1_TMB,153.0,70.0,,132.0,,,,,"BOR_n=137, OS_n=143, Both_BOR_OS=132, BOR_only=5, OS_only=11, Neither=5; In OS_143: PD-L1=67, TMB=67, Both_PDL1_TMB=35",,,,,,
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Int153_vs_Legacy_Int153,Inflamed_Hot,Inflamed_Hot,49.0,96.08
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Int153_vs_Legacy_Int153,Inflamed_Hot,Cold_A_Desert,0.0,96.08
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Int153_vs_Legacy_Int153,Inflamed_Hot,Cold_B_Excluded,2.0,96.08
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Int153_vs_Legacy_Int153,Cold_A_Desert,Inflamed_Hot,1.0,96.08
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Int153_vs_Legacy_Int153,Cold_A_Desert,Cold_A_Desert,52.0,96.08
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Int153_vs_Legacy_Int153,Cold_A_Desert,Cold_B_Excluded,1.0,96.08
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Int153_vs_Legacy_Int153,Cold_B_Excluded,Inflamed_Hot,1.0,96.08
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Int153_vs_Legacy_Int153,Cold_B_Excluded,Cold_A_Desert,1.0,96.08
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Int153_vs_Legacy_Int153,Cold_B_Excluded,Cold_B_Excluded,46.0,96.08
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Ext4GEO_vs_Legacy_Int153,Inflamed_Hot,Inflamed_Hot,44.0,94.12
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Ext4GEO_vs_Legacy_Int153,Inflamed_Hot,Cold_A_Desert,3.0,94.12
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Ext4GEO_vs_Legacy_Int153,Inflamed_Hot,Cold_B_Excluded,4.0,94.12
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Ext4GEO_vs_Legacy_Int153,Cold_A_Desert,Inflamed_Hot,0.0,94.12
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Ext4GEO_vs_Legacy_Int153,Cold_A_Desert,Cold_A_Desert,53.0,94.12
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Ext4GEO_vs_Legacy_Int153,Cold_A_Desert,Cold_B_Excluded,1.0,94.12
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Ext4GEO_vs_Legacy_Int153,Cold_B_Excluded,Inflamed_Hot,0.0,94.12
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Ext4GEO_vs_Legacy_Int153,Cold_B_Excluded,Cold_A_Desert,1.0,94.12
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_All_n153,Clean_Ext4GEO_vs_Legacy_Int153,Cold_B_Excluded,Cold_B_Excluded,47.0,94.12
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Int153_vs_Legacy_Int153,Inflamed_Hot,Inflamed_Hot,44.0,97.81
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Int153_vs_Legacy_Int153,Inflamed_Hot,Cold_A_Desert,0.0,97.81
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Int153_vs_Legacy_Int153,Inflamed_Hot,Cold_B_Excluded,1.0,97.81
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Int153_vs_Legacy_Int153,Cold_A_Desert,Inflamed_Hot,1.0,97.81
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Int153_vs_Legacy_Int153,Cold_A_Desert,Cold_A_Desert,47.0,97.81
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Int153_vs_Legacy_Int153,Cold_A_Desert,Cold_B_Excluded,0.0,97.81
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Int153_vs_Legacy_Int153,Cold_B_Excluded,Inflamed_Hot,1.0,97.81
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Int153_vs_Legacy_Int153,Cold_B_Excluded,Cold_A_Desert,0.0,97.81
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Int153_vs_Legacy_Int153,Cold_B_Excluded,Cold_B_Excluded,43.0,97.81
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Ext4GEO_vs_Legacy_Int153,Inflamed_Hot,Inflamed_Hot,39.0,95.62
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Ext4GEO_vs_Legacy_Int153,Inflamed_Hot,Cold_A_Desert,3.0,95.62
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Ext4GEO_vs_Legacy_Int153,Inflamed_Hot,Cold_B_Excluded,3.0,95.62
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Ext4GEO_vs_Legacy_Int153,Cold_A_Desert,Inflamed_Hot,0.0,95.62
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Ext4GEO_vs_Legacy_Int153,Cold_A_Desert,Cold_A_Desert,48.0,95.62
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Ext4GEO_vs_Legacy_Int153,Cold_A_Desert,Cold_B_Excluded,0.0,95.62
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Ext4GEO_vs_Legacy_Int153,Cold_B_Excluded,Inflamed_Hot,0.0,95.62
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Ext4GEO_vs_Legacy_Int153,Cold_B_Excluded,Cold_A_Desert,0.0,95.62
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_BOR_n137,Clean_Ext4GEO_vs_Legacy_Int153,Cold_B_Excluded,Cold_B_Excluded,44.0,95.62
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Int153_vs_Legacy_Int153,Inflamed_Hot,Inflamed_Hot,47.0,97.2
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Int153_vs_Legacy_Int153,Inflamed_Hot,Cold_A_Desert,0.0,97.2
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Int153_vs_Legacy_Int153,Inflamed_Hot,Cold_B_Excluded,1.0,97.2
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Int153_vs_Legacy_Int153,Cold_A_Desert,Inflamed_Hot,1.0,97.2
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Int153_vs_Legacy_Int153,Cold_A_Desert,Cold_A_Desert,49.0,97.2
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Int153_vs_Legacy_Int153,Cold_A_Desert,Cold_B_Excluded,1.0,97.2
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Int153_vs_Legacy_Int153,Cold_B_Excluded,Inflamed_Hot,1.0,97.2
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Int153_vs_Legacy_Int153,Cold_B_Excluded,Cold_A_Desert,0.0,97.2
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Int153_vs_Legacy_Int153,Cold_B_Excluded,Cold_B_Excluded,43.0,97.2
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Ext4GEO_vs_Legacy_Int153,Inflamed_Hot,Inflamed_Hot,42.0,95.1
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Ext4GEO_vs_Legacy_Int153,Inflamed_Hot,Cold_A_Desert,3.0,95.1
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Ext4GEO_vs_Legacy_Int153,Inflamed_Hot,Cold_B_Excluded,3.0,95.1
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Ext4GEO_vs_Legacy_Int153,Cold_A_Desert,Inflamed_Hot,0.0,95.1
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Ext4GEO_vs_Legacy_Int153,Cold_A_Desert,Cold_A_Desert,50.0,95.1
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Ext4GEO_vs_Legacy_Int153,Cold_A_Desert,Cold_B_Excluded,1.0,95.1
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Ext4GEO_vs_Legacy_Int153,Cold_B_Excluded,Inflamed_Hot,0.0,95.1
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Ext4GEO_vs_Legacy_Int153,Cold_B_Excluded,Cold_A_Desert,0.0,95.1
+Reclass_3x3_Contingency,,,,,,,,,,,,,,,SU2C_OS_n143,Clean_Ext4GEO_vs_Legacy_Int153,Cold_B_Excluded,Cold_B_Excluded,44.0,95.1

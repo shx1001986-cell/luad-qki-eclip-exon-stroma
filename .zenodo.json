@@ -1,0 +1,47 @@
+{
+  "title": "QKI eCLIP-proximal exon usage tracks PDGFRB-associated stromal expression in primary lung adenocarcinoma",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-20",
+  "description": "Reproducibility code, de-identified verification input matrices, source data workbooks, and provenance manifests accompanying the manuscript: \"QKI eCLIP-proximal exon usage tracks PDGFRB-associated stromal expression in primary lung adenocarcinoma\". Includes full 30-gene TCGA exon reconstruction references, exact 96 bp ADD3 recount3 GSE81089 matrices, 100% full-cell LuCA donor aggregations, strict 6-NN Visium spatial summaries, corrected 4-GEO NSCLC ICB out-of-fold features, and de-identified SU2C-MARK clean NoNOTCH3 audit summaries. Funding: This work was supported by the Gansu Provincial Science Fund for Distinguished Young Scholars (Grant No. 26JRRA027) and the Natural Science Foundation of Gansu Province (Grant No. 26JRRA1459).",
+  "creators": [
+    {
+      "name": "Su, Hongxin",
+      "affiliation": "Department of Radiation Oncology, The First Hospital of Lanzhou University; The First Clinical Medical College of Lanzhou University",
+      "orcid": "0000-0002-2739-2521"
+    },
+    {
+      "name": "Su, Fei",
+      "affiliation": "Department of Oncology, The First Hospital of Lanzhou University",
+      "orcid": "0000-0002-5498-6130"
+    },
+    {
+      "name": "Dai, Ziying",
+      "affiliation": "Department of Radiation Oncology, The First Hospital of Lanzhou University; The First Clinical Medical College of Lanzhou University"
+    },
+    {
+      "name": "Guan, Quanlin",
+      "affiliation": "Department of Surgical Oncology, The First Hospital of Lanzhou University; The First Clinical Medical College of Lanzhou University",
+      "orcid": "0000-0003-0409-6823"
+    }
+  ],
+  "keywords": [
+    "lung adenocarcinoma",
+    "alternative splicing",
+    "QKI",
+    "RBM47",
+    "eCLIP",
+    "PDGFRB",
+    "perivascular stroma",
+    "spatial transcriptomics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/SHX1001986-cell/luad-qki-eclip-exon-stroma",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
