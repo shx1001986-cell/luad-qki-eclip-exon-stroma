@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SHX1001986-cell/luad-qki-eclip-exon-stroma/blob/main/notebooks/Colab_Independent_Verification.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SHX1001986-cell/luad-qki-eclip-exon-stroma/blob/main/notebooks/Colab_Independent_Verification.ipynb) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25457320.svg)](https://doi.org/10.5281/zenodo.25457320)
 
 # QKI eCLIP-proximal exon usage tracks PDGFRB-associated stromal expression in primary lung adenocarcinoma
 
@@ -85,6 +85,14 @@ python scripts/02_verify_all_headline_results.py --out verification_receipt.json
 6. **Check 6:** `SU2C-MARK` unified `CleanNoNOTCH3` dual thresholds (`0.2546` & `0.4176`), `n = 35` `TMB + PD-L1` complete-case overlap, and covariance-joint PH `P`.
 7. **Check 7:** `DepMap 24Q2` CRISPR genome-wide BH-FDR (`18,443` rows / `17,931` finite tests), confirming `ITGAV` as the sole `LUAD (n = 51)` hit (`FDR = 0.0330`) and `DTL`/`MTOR` pan-essential exclusion.
 8. **Check 8:** `CPTAC-3` proteome (`9,053` modeled, `596` `FDR < 0.05`, `MCAM P = 0.00667` nominal tier) and strict `16 × 10` `Table 1` CSV check.
+
+## Citation & Verified Cloud Archive
+
+If you use this code or derived verification tables, please cite the permanent Zenodo `v1.0.0` release:
+
+- **Permanent archive (Zenodo v1.0.0):** https://doi.org/10.5281/zenodo.25457320 (`DOI: 10.5281/zenodo.25457320`)
+- **Citation metadata:** See [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json).
+- **Verified Google Colab run (`colab_verification_receipt.json`):** All 47 archived release files passed cross-platform SHA-256 verification and all 8 headline analytical checks (145 individual metric assertions, tolerance `1e-4`) were independently reproduced in a clean Linux Google Colab environment (`Linux-6.6.159+-x86_64-with-glibc2.39`, `Python 3.13.18`; verified December 20, 2026) via `notebooks/Colab_Independent_Verification.ipynb`. The archived receipt file (`colab_verification_receipt.json`, SHA-256 `4014004a2d9ecd32...`) accompanies the manuscript submission package.
 
 ## License & Data Governance
 
